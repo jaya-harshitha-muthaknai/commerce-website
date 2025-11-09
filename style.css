@@ -1,0 +1,62 @@
+*{
+    font-family: 'Times New Roman';
+    /* border: 1px solid black; */
+}
+
+.navbar{
+    background-color: rgb(183, 247, 183);
+}
+
+.nav-link{
+    color:darkolivegreen;
+    font-weight: bold;
+}
+.nav-link:hover{
+    color: white;
+}
+
+#home{
+    background-image: url('./i3.jpg');
+    width: 100vw;
+    height: 70vh;
+    background-size:cover;
+    background-position: center;
+}
+
+.homeheading h1{
+    color:white;
+    text-shadow: 2px 3px 10px black;
+    font-size:50px;
+}
+.d-block{
+    width: 100%;
+    aspect-ratio: 3/2;
+}
+.aboutcontent h3{
+    color:darkolivegreen;
+}
+.card img{
+    width: 100%;
+    aspect-ratio: 3/2;
+}
+.aboutcontent p{
+    font-size: 25px; 
+}
+.input-group-text{
+    background-color: rgb(183, 247, 183);
+    color:darkolivegreen;
+    border:none;
+    font-weight:bold;
+}
+#footer a{
+    color:darkolivegreen;
+}
+#footer{
+    background-color:rgb(183, 247, 183);
+    padding:30px;
+    font-weight: bold;
+}
+.carousel-item p,h5{
+    color:black;
+
+}
